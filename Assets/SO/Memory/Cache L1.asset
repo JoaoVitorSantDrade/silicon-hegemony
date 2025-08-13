@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb472f1b9ea2e93479aa0a54698175a1, type: 3}
+  m_Name: Cache L1
+  m_EditorClassIdentifier: 
+  TechName: 14nm High-Performance SRAM
+  Type: 0
+  Area_per_MB: 1.293
+  Power_per_MB: 0.303

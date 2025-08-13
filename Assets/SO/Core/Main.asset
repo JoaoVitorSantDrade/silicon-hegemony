@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c8050c2229926a49becf4b59a8114ce, type: 3}
+  m_Name: Main
+  m_EditorClassIdentifier: 
+  CoreTypeName: Performance-Core
+  ClockSpeed_GHz: 4.5
+  TechnologyNode_nm: 32
+  FrontEnd:
+    DecodeWidth: 5
+    TechEfficiency: 1.271
+    BaseArea: 1.02
+    BasePower: 0.94
+  ExecutionEngine:
+    IntegerUnits: 3
+    FloatingPointUnits: 3
+    TechEfficiency: 1.238
+    BaseArea: 1.43
+    BasePower: 1.15
+  Caches:
+  - LevelName: L1
+    Technology: {fileID: 11400000, guid: a23a862ecbe7ec74f97d49a10044551c, type: 2}
+    Size_kB: 12
+    HitRate: 0.838
+    AccessPenalty: 0.084
+  IPC: 2.7543213
+  SingleCorePerformance: 12.394446
+  CoreArea_mm2: 16.5144
+  CorePower_W: 19.396183
+  BandwidthRequirement_GBs: 6.101999

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7febcf6eae1f7349a461c497788f93f, type: 3}
+  m_Name: DoubleBuss
+  m_EditorClassIdentifier: 
+  InterconnectName: Ring Bus
+  Bandwidth_GBs: 40
+  BandwidthEfficiency: 0.976
+  ContentionFactor: 0.0128
+  MaxSupportedConnections: 8
+  Area_mm2: 22.48
+  Power_W: 15.59
